@@ -340,7 +340,7 @@ public final class Tracker {
     }
 
     private static void beep(MinecraftClient mc, float pitch) {
-        SimpleSoundInstance().play(PositionedSoundInstance.forUI(
+        mc.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvent, float, float));
                 SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP, pitch, (float) cfg.volume));
     }
 
