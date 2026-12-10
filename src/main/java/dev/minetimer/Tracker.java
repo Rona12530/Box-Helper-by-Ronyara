@@ -10,6 +10,7 @@ import net.minecraft.util.hit.BlockHitResult;
 import net.minecraft.util.hit.HitResult;
 import net.minecraft.util.math.Box;
 import net.minecraft.util.math.Vec3d;
+import net.minecraft.client.resources.sounds.SimpleSoundInstance;
 
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -339,7 +340,7 @@ public final class Tracker {
     }
 
     private static void beep(MinecraftClient mc, float pitch) {
-        mc.getSoundManager().play(PositionedSoundInstance.master(
+        SimpleSoundInstance().play(PositionedSoundInstance.forUI(
                 SoundEvents.ENTITY_EXPERIENCE_ORB_PICKUP, pitch, (float) cfg.volume));
     }
 
